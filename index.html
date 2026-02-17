@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'orbitron',sans-serif;
+        }
+
+        body{
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            background: #050510;
+            color: white;
+        }
+
+        /*CARD*/
+
+        .card{
+            width: 350px;
+            padding: 40px 25px;
+            border-radius: 20px;
+            background: #0d0d1a;
+            box-shadow: 0 0 40px #00f2ff33;
+            text-align: center;
+            border: 1px solid #00f2ff55;
+        }
+
+        /*PROFILE*/
+
+        .profile{
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            border: 3px solid #00f2ff;
+            box-shadow: 0 0 20px #00f2ff;
+            object-fit: cover;
+            margin-bottom: 20px;
+        }
+
+        /*TEXT*/
+
+        h2{
+            color: #00f2ff;
+            margin-bottom: 5px;
+            text-shadow: 0 0 10px #00f2ff;
+        }
+
+        p{
+            opacity:0.7;
+            margin-bottom: 25px;
+        }
+
+        /*BUTTONS*/
+
+        .link{
+            display: block;
+            width: 85%;
+            margin: 12px auto;
+            padding: 12px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            color: #00f2ff;
+            border: 1px solid #00f2ff;
+            transition: 0.3s;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .link:hover{
+            background: #00f2ff;
+            color: #000;
+            box-shadow: 0 0 20px #00f2ff,0 0 40px #00f2ff;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <img src="C:\Users\Bruker\OneDrive\Desktop\photo_2026-01-30_21-55-3777.jpg" class="profile">
+
+        <h2>Ahmad</h2>
+        <p>IT Student | Cyber Mode</p>
+
+        <a href="https://facebook.com/ahmad.wrya.969" target="_blank" class="link">Facebook</a>
+        <a href="https://instagram.com/ahma_dshaqlawa" target="_blank" class="link">Instagram</a>
+        <a href="https://snapchat.com/add/ahmadwrya111" target="_blank" class="link">Snapchat</a>
+        <a href="https://tiktok.com/@a7madxoshnaw" target="_blank" class="link">TikTok</a>
+        <a href="https://t.me/Ahmadwrya22" target="_blank" class="link">Telegram</a>
+        <a href="https://wa.me/9647831830874" target="_blank" class="link">WhatsApp</a>
+    </div>
+</body>
+</html>
